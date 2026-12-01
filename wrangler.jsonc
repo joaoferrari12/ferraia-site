@@ -6,6 +6,8 @@
 //   npx wrangler deploy --config ..\ferraia-site\wrangler.jsonc
 {
   "name": "ferraia-site",
+  // Conta do João na Cloudflare. Desde 30/11/2026 ele também é membro da conta da Duda (Dance by Maria), e o wrangler sem account_id para de escolher sozinho.
+  "account_id": "7af8a3387bee7d92712b9b7e65af434c",
   "compatibility_date": "2026-11-06",
   "assets": {
     "directory": "./site",
